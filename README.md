@@ -1,4 +1,4 @@
-Heart Disease Prediction & Analytics Dashboard
+**Heart Disease Prediction & Analytics Dashboard**
 
 This project predicts heart disease using Machine Learning and visualizes healthcare insights through an interactive Power BI dashboard.
 
