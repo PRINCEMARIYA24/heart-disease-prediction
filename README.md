@@ -3,6 +3,7 @@ Heart Disease Prediction & Analytics Dashboard
 This project predicts heart disease using Machine Learning and visualizes healthcare insights through an interactive Power BI dashboard.
 
 **Data Cleaning**
+
 Exploratory Data Analysis
 Feature Engineering
 Machine Learning
@@ -19,6 +20,7 @@ Power BI
 Jupyter Notebook
 
 **Dataset**
+
 Health Dataset containing patient information such as
 Age
 Gender
@@ -31,11 +33,13 @@ BMI
 Target
 
 **Machine Learning Models**
+
 Logistic Regression
 Decision Tree
 Random Forest
 
 **Evaluation Metrics**
+
 Accuracy
 Precision
 Recall
